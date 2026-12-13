@@ -256,7 +256,7 @@ svg.iconify {
 .links-social {
   grid-column: 1 / -1;
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(6, 1fr);
   gap: 0.5rem;
 }
 
@@ -371,6 +371,69 @@ svg.iconify {
 @media (prefers-reduced-motion: reduce) {
   .record {
     animation: none;
+  }
+}
+
+@media (max-height: 700px) {
+  .card {
+    padding: 0.875rem 1rem;
+  }
+
+  .avatar {
+    width: 52px;
+    height: 52px;
+    margin-bottom: 0.375rem;
+  }
+
+  .name {
+    font-size: 1.625rem;
+  }
+
+  .subtitle {
+    font-size: 0.875rem;
+  }
+
+  .location,
+  .roles {
+    margin-bottom: 0.5rem;
+  }
+
+  .roles,
+  .bio {
+    font-size: 0.8125rem;
+    line-height: 1.35;
+  }
+
+  .bio,
+  .links {
+    margin-bottom: 0.625rem;
+  }
+
+  .link {
+    min-height: 38px;
+  }
+
+  .skills {
+    gap: 0.375rem 0.75rem;
+    padding-top: 0.5rem;
+  }
+
+  .skills p {
+    font-size: 0.75rem;
+    line-height: 1.35;
+  }
+
+  .skills span {
+    font-size: 0.875rem;
+  }
+
+  .now-playing {
+    margin-top: 0.5rem;
+  }
+
+  .record {
+    width: 30px;
+    height: 30px;
   }
 }
 

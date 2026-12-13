@@ -10,6 +10,7 @@
     { href: "https://www.asternberg.xyz", icon: "ph:globe-simple", label: "Website" },
     { href: "https://www.youtube.com/@yoyojesus", icon: "simple-icons:youtube", label: "YouTube" },
     { href: "https://blog.yoyojesus.xyz", icon: "ph:article", label: "Blog" },
+    { href: "https://speach.asternberg.xyz", icon: "ph:presentation", label: "Talks" },
   ];
 
   const name = ["Austin", "Sternberg"];

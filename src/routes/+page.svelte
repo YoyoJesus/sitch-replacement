@@ -120,7 +120,7 @@
     {/each}
   </section>
 
-  <a class="now-playing" href={track?.url ?? "https://www.last.fm/user/yoyojesus"} target="_blank" rel="noopener">
+  <a class="now-playing" href={track?.url ?? "https://open.spotify.com/"} target="_blank" rel="noopener">
     <span class="record" class:spinning={track?.nowPlaying} aria-hidden="true">
       {#if track?.image}
         <img src={track.image} alt="" />
@@ -131,7 +131,7 @@
         <span class="now-playing-track">{track.name}</span>
         <span class="now-playing-meta">{track.nowPlaying ? "Now playing" : "Last played"} · {track.artist}</span>
       {:else}
-        <span class="now-playing-track">Listening on Last.fm</span>
+        <span class="now-playing-track">Listening on Spotify</span>
         <span class="now-playing-meta">@yoyojesus</span>
       {/if}
     </span>
